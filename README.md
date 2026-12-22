@@ -128,7 +128,7 @@ Hands-on beginner projects built while practicing concepts from the playlist:
 git clone https://github.com/mustakkhan-dev/Python-Programming.git
 
 # 2. Navigate into the project folder
-cd <your-repo-name>
+cd Python-Programming
 
 # 3. Verify Python is installed
 python --version
